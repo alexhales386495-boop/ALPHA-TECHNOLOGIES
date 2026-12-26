@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#080d18">
+<title>ALPHA MARKETPLACE</title>
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/marketplace.css">
+</head>
+<body>
+
+<header class="topbar">
+  <a class="brand" href="../index.html">
+    <span class="market-logo">Α</span>
+    <span>ALPHA <b>MARKETPLACE</b><small>DISCOVER DIGITAL PRODUCTS</small></span>
+  </a>
+  <a class="back-home" href="../index.html">← HOME</a>
+</header>
+
+<main>
+<section class="market-hero">
+  <span class="market-tag">ALPHA TECHNOLOGIES / MARKETPLACE</span>
+  <h1>DISCOVER THE <span>DIGITAL WORLD.</span></h1>
+  <p>Explore apps, games, AI tools and software from ALPHA and independent developers.</p>
+  <div class="market-search">
+    <span>⌕</span>
+    <input id="searchInput" type="search" placeholder="Search apps, games, AI tools...">
+  </div>
+</section>
+
+<section class="market-content">
+  <div class="market-heading">
+    <div><span class="market-tag">01 / PRODUCT DISCOVERY</span><h2>EXPLORE PRODUCTS</h2></div>
+    <span id="resultCount">0 PRODUCTS</span>
+  </div>
+
+  <div class="filters" id="filters">
+    <button class="filter active" data-category="all">ALL</button>
+    <button class="filter" data-category="apps">APPS</button>
+    <button class="filter" data-category="games">GAMES</button>
+    <button class="filter" data-category="ai">AI TOOLS</button>
+    <button class="filter" data-category="software">SOFTWARE</button>
+  </div>
+
+  <div class="ownership-tabs">
+    <button class="owner-tab active" data-owner="all">ALL CREATORS</button>
+    <button class="owner-tab" data-owner="alpha">ALPHA PRODUCTS</button>
+    <button class="owner-tab" data-owner="independent">INDEPENDENT DEVELOPERS</button>
+  </div>
+
+  <div class="product-grid" id="productGrid">
+    <article class="product-card" data-category="games" data-owner="alpha" data-search="alpha real city open world game">
+      <div class="product-art art-city"><span>Α</span><small>OPEN WORLD</small></div>
+      <div class="product-info"><span class="product-type">GAME · ALPHA</span><h3>ALPHA REAL CITY</h3><p>An ambitious open-world city game project.</p><span class="product-status">IN DEVELOPMENT</span></div>
+    </article>
+
+    <article class="product-card" data-category="apps" data-owner="alpha" data-search="alpha assistant ai application">
+      <div class="product-art art-assistant"><span>✧</span><small>SMART ASSISTANT</small></div>
+      <div class="product-info"><span class="product-type">APP · ALPHA</span><h3>ALPHA ASSISTANT</h3><p>A digital assistant project in the ALPHA ecosystem.</p><span class="product-status">PROJECT LISTING</span></div>
+    </article>
+
+    <article class="product-card" data-category="ai" data-owner="alpha" data-search="alpha youtube autopilot ai studio video">
+      <div class="product-art art-ai"><span>AI</span><small>CREATIVE STUDIO</small></div>
+      <div class="product-info"><span class="product-type">AI · ALPHA</span><h3>ALPHA AI STUDIO</h3><p>An AI-assisted content creation project.</p><span class="product-status">PROJECT LISTING</span></div>
+    </article>
+
+    
+  </div>
+
+  <div class="empty-state" id="emptyState" hidden>
+    <span>⌕</span><h3>NO PRODUCTS FOUND</h3><p>Try another search or category.</p>
+  </div>
+</section>
+
+<section class="developer-banner">
+  <span class="market-tag">02 / FOR CREATORS</span>
+  <h2>BUILT SOMETHING <span>AMAZING?</span></h2>
+  <p>Independent developers can submit products for review. Approved local demo submissions appear here.</p>
+  <a href="developer.html" class="developer-link">DEVELOPER INFORMATION ↗</a>
+  <small>Local demonstration: approved submissions appear only in this browser profile.</small>
+</section>
+</main>
+
+<footer>
+  <a class="footer-brand" href="../index.html">Α ALPHA TECHNOLOGIES</a>
+  <p>Discover. Create. Connect.</p>
+  <small>© 2026 ALPHA TECHNOLOGIES</small>
+</footer>
+<script src="../js/marketplace.js"></script>
+</body>
+</html>

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#080d18">
+<title>ALPHA DEVELOPER PORTAL</title>
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/marketplace.css">
+<link rel="stylesheet" href="../css/developer.css">
+</head>
+<body>
+<header class="topbar">
+<a class="brand" href="../index.html"><span class="market-logo">Α</span><span>ALPHA <b>DEVELOPERS</b><small>CREATE AND CONNECT</small></span></a>
+<a class="back-home" href="marketplace.html">← MARKETPLACE</a>
+</header>
+
+<main>
+<section class="market-hero">
+<span class="market-tag">ALPHA TECHNOLOGIES / DEVELOPER PORTAL</span>
+<h1>CREATE. <span>SUBMIT.</span><br>GET DISCOVERED.</h1>
+<p>Introduce your digital product to the ALPHA Marketplace. This is a local demonstration portal; submissions are saved only in this browser.</p>
+</section>
+
+<section class="developer-form-section">
+<div class="form-heading">
+<span class="market-tag">01 / PRODUCT SUBMISSION</span>
+<h2>SUBMIT YOUR PRODUCT</h2>
+<p>Fill in your product information below.</p>
+</div>
+
+<form id="submissionForm">
+<label for="developerName">DEVELOPER / STUDIO NAME</label>
+<input id="developerName" maxlength="70" required placeholder="Your name or studio">
+
+<label for="productName">PRODUCT NAME</label>
+<input id="productName" maxlength="80" required placeholder="Enter product name">
+
+<label for="category">PRODUCT CATEGORY</label>
+<select id="category" required>
+<option value="">Select category</option>
+<option>Apps</option>
+<option>Games</option>
+<option>AI Tools</option>
+<option>Software</option>
+<option>Other</option>
+</select>
+
+<label for="description">PRODUCT DESCRIPTION</label>
+<textarea id="description" maxlength="1000" required rows="5" placeholder="Explain what your product does..."></textarea>
+
+<label for="productLink">PRODUCT LINK (OPTIONAL)</label>
+<input id="productLink" type="url" placeholder="https://example.com">
+
+<label class="ownership-check">
+<input id="ownership" type="checkbox" required>
+<span>I confirm that I own this product or have permission to submit it.</span>
+</label>
+
+<button class="submit-product" type="submit">SAVE LOCAL SUBMISSION ↗</button>
+<p class="form-notice">DEMO ONLY: This does not publish your product or send it to ALPHA. No account is created.</p>
+</form>
+</section>
+
+<section class="developer-form-section saved-section">
+<div class="form-heading">
+<span class="market-tag">02 / LOCAL RECORDS</span>
+<h2>YOUR SUBMISSIONS</h2>
+<p id="submissionCount">0 saved submissions</p>
+</div>
+<div id="submissionList" class="submission-list"></div>
+</section>
+</main>
+
+<footer>
+<a class="footer-brand" href="../index.html">Α ALPHA TECHNOLOGIES</a>
+<p>BUILD BEYOND LIMITS</p>
+<small>LOCAL DEVELOPER PORTAL DEMO</small>
+</footer>
+<script src="../js/developer.js"></script>
+</body>
+</html>

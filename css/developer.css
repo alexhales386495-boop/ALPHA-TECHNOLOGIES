@@ -1,0 +1,20 @@
+.developer-form-section{padding:65px 8%;max-width:900px;margin:auto}
+.form-heading h2{font-size:30px;margin:15px 0}
+.form-heading p{color:#9ba9bc;font-size:13px}
+#submissionForm{margin-top:35px;padding:28px;background:#101a2b;border:1px solid #ffffff18}
+#submissionForm>label:not(.ownership-check){display:block;color:#36c8ff;font-size:10px;letter-spacing:2px;margin:22px 0 9px}
+#submissionForm input:not([type=checkbox]),#submissionForm select,#submissionForm textarea{width:100%;padding:15px;background:#080d18;border:1px solid #ffffff25;color:#f3f6fc;border-radius:3px;font:inherit;font-size:13px;outline:none}
+#submissionForm input:focus,#submissionForm select:focus,#submissionForm textarea:focus{border-color:#36c8ff}
+#submissionForm textarea{resize:vertical;line-height:1.7}
+.ownership-check{display:flex;align-items:flex-start;gap:12px;margin:25px 0;color:#bdc8d7;font-size:12px;line-height:1.7}
+.ownership-check input{width:18px;height:18px;accent-color:#d7a83d;flex-shrink:0}
+.submit-product{width:100%;padding:17px;background:#d7a83d;color:#111;border:0;font-weight:bold;letter-spacing:1px}
+.form-notice{font-size:10px;line-height:1.7;color:#8b9bb0;margin-top:16px}
+.submission-list{display:grid;gap:12px;margin-top:25px}
+.submission-item{padding:20px;background:#101a2b;border:1px solid #ffffff18}
+.submission-item h3{margin:8px 0}
+.submission-item p{font-size:12px;line-height:1.7;color:#aab7c8;overflow-wrap:anywhere}
+.submission-item small{color:#36c8ff;letter-spacing:1px}
+.delete-submission{padding:9px 12px;color:#ffaaaa;background:transparent;border:1px solid #a44;font-size:10px}
+.no-submissions{color:#8b9bb0;padding:20px 0;font-size:13px}
+@media(max-width:500px){.developer-form-section{padding:50px 6%}#submissionForm{padding:19px}.form-heading h2{font-size:25px}}

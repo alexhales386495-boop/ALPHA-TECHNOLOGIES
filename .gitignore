@@ -1,0 +1,8 @@
+.git/
+*.backup
+*.before*
+server.log
+server.pid
+pages/admin.html
+css/admin.css
+js/admin.js

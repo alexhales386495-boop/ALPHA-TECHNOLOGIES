@@ -1,0 +1,30 @@
+.company-hero,.company-section{position:relative;padding:85px 8%;overflow:hidden}
+.company-hero{min-height:430px;background:radial-gradient(ellipse at 80% 40%,#123452 0%,#080d18 55%);border-bottom:1px solid #26364a}
+.company-tag,.company-label{color:#36c8ff;font-size:11px;letter-spacing:3px;font-weight:700}
+.company-hero h1{font-size:clamp(43px,9vw,88px);line-height:1.02;margin:25px 0;position:relative;z-index:1}
+.company-hero h1 span,.company-section h2 span{color:#d7a83d}
+.company-hero p,.company-section>p{max-width:680px;color:#aab8ca;line-height:1.9}
+.company-cta{display:inline-block;margin-top:22px;padding:15px 22px;background:#d7a83d;color:#080d18;text-decoration:none;font-weight:800;letter-spacing:1px}
+.company-symbol{position:absolute;right:9%;top:35px;font-size:260px;color:#36c8ff12;font-weight:900}
+.company-section{border-bottom:1px solid #253246}
+.company-section h2{font-size:clamp(30px,6vw,55px);line-height:1.15;margin:20px 0}
+.company-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:15px;margin-top:30px}
+.company-grid article{padding:24px;background:linear-gradient(145deg,#111f31,#0b1220);border:1px solid #26364a;border-radius:10px}
+.company-grid article b{color:#36c8ff}
+.company-grid h3{color:#d7a83d;letter-spacing:1px}
+.company-grid p,.company-grid a{color:#aab8ca;line-height:1.7}
+.company-grid a{font-size:11px;text-decoration:none}
+.ownership{background:#0b1422}
+.ownership-note{margin-top:25px;padding:18px;border-left:3px solid #d7a83d;background:#111f31;color:#d7a83d;font-size:12px;letter-spacing:1px}
+#faq details{border-bottom:1px solid #26364a;padding:18px 5px;color:#e9edf5}
+#faq summary{cursor:pointer;font-weight:700}
+#faq details p{color:#aab8ca;line-height:1.8}
+.contact{background:radial-gradient(ellipse at 50% 100%,#102b40,#080d18 70%)}
+.contact-note{font-size:12px;color:#8495aa!important;margin-top:25px}
+.company-footer{text-align:center;padding:45px 15px;background:#060a12;color:#aab8ca}
+.company-footer>a{color:#d7a83d;font-weight:800;text-decoration:none}
+.company-footer div{margin:20px}
+.company-footer div a{color:#36c8ff;text-decoration:none;font-size:12px}
+.company-footer small{font-size:10px;letter-spacing:1px}
+@media(max-width:600px){.company-hero,.company-section{padding:65px 6%}.company-symbol{right:0;top:90px;font-size:160px}.company-grid{grid-template-columns:1fr 1fr}.company-grid article{padding:16px}}
+@media(max-width:380px){.company-grid{grid-template-columns:1fr}}
