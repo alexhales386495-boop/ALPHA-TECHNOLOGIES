@@ -1,0 +1,14 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "alpha-tech-api",
+  "main": "worker/index.js",
+  "compatibility_date": "2026-12-26",
+  "workers_dev": true,
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "alpha-tech-db",
+      "database_id": "9a54376c-5f3b-41c6-ad2d-7a9732985084"
+    }
+  ]
+}
